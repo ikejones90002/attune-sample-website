@@ -44,11 +44,14 @@
 }
 
 .cta-primary {
-  background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-hover) 100%);
+  /* Solid strong accent, per tokens.css: white text on it is AAA in both
+     themes. (The old violet gradient computed to 2.72:1 at its light end,
+     failing WCAG 1.4.3 for the button's text.) */
+  background: var(--color-accent-strong);
   padding: 1rem 2.5rem;
   font-size: 1.1rem;
   border-radius: 12px;
-  box-shadow: 0 4px 16px rgba(139, 92, 246, 0.4);
+  box-shadow: 0 4px 16px rgba(109, 40, 217, 0.4);
   /* Links styled as CTAs */
   display: inline-block;
   text-decoration: none;

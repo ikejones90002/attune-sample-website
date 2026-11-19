@@ -33,6 +33,9 @@
 
   --color-border-subtle: rgba(255, 255, 255, 0.1);
   --color-border-medium: rgba(255, 255, 255, 0.2);
+  /* For boundaries that must be identifiable on their own (WCAG 1.4.11,
+     >= 3:1 against the card): form-field borders. */
+  --color-border-strong: rgba(255, 255, 255, 0.45);
 
   --color-success: #34d399;
   --color-warning: #fbbf24;
@@ -109,6 +112,7 @@
   --accent-light: var(--color-accent-text);
   --border-subtle: var(--color-border-subtle);
   --border-medium: var(--color-border-medium);
+  --border-strong: var(--color-border-strong);
   --success: var(--color-success);
   --warning: var(--color-warning);
   --error: var(--color-error);
@@ -133,6 +137,7 @@
 
   --color-border-subtle: rgba(23, 23, 28, 0.1);
   --color-border-medium: rgba(23, 23, 28, 0.2);
+  --color-border-strong: rgba(23, 23, 28, 0.55);
 
   --color-success: #047857;
   --color-warning: #92400e;
