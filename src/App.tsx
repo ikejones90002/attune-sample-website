@@ -18,6 +18,8 @@ import { Messages } from './pages/Messages';
 import { Community } from './pages/Community';
 import { Safety } from './pages/Safety';
 import { Settings } from './pages/Settings';
+import Accessibility from './pages/Accessibility';
+import NotFound from './pages/NotFound';
 
 function Navigation() {
   const location = useLocation();
@@ -98,6 +100,8 @@ function App() {
           <Route path="/community" element={<Community />} />
           <Route path="/safety" element={<Safety />} />
           <Route path="/settings" element={<Settings />} />
+          <Route path="/accessibility" element={<Accessibility />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
       {!hideHeaderFooter && (
@@ -109,6 +113,7 @@ function App() {
               <Link to="/about">About</Link>
               <Link to="/roadmap">Roadmap</Link>
               <Link to="/architecture">Architecture</Link>
+              <Link to="/accessibility">Accessibility</Link>
             </nav>
             <p className="footer-copyright">© 2026 Attune · A 103 Software Solutions LLC prototype. All sample data is fictional.</p>
           </div>

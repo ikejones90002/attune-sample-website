@@ -1,0 +1,11 @@
+.not-found-page {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 3rem 1rem 4rem;
+  text-align: center;
+}
+
+.not-found-page .page-header {
+  margin-bottom: 2rem;
+}
