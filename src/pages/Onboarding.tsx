@@ -25,6 +25,7 @@ type OnboardingStep = (typeof STEPS)[number];
 const INITIAL_PROFILE: UserProfile = {
   name: '',
   age: 18,
+  gender: '',
   location: '',
   bio: '',
   interests: [],
@@ -528,6 +529,22 @@ function Onboarding() {
                     Please enter an age of 18 or older. Attune is an 18+ community.
                   </p>
                 )}
+              </div>
+
+              <div className="form-group">
+                <label htmlFor="gender">Gender</label>
+                <select
+                  id="gender"
+                  value={profile.gender}
+                  onChange={(e) =>
+                    updateProfile('gender', e.target.value as UserProfile['gender'])
+                  }
+                >
+                  <option value="">Prefer not to say</option>
+                  <option value="Woman">Woman</option>
+                  <option value="Man">Man</option>
+                  <option value="Nonbinary">Nonbinary</option>
+                </select>
               </div>
 
               <div className="form-group">

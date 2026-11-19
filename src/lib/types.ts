@@ -25,9 +25,14 @@ export interface MatchingPrefs {
   openTo: string[];
 }
 
+/** Gender values used by profiles and by the "I'm open to" preference. */
+export type Gender = 'Woman' | 'Man' | 'Nonbinary';
+
 export interface UserProfile {
   name: string;
   age: number;
+  /** '' when the user hasn't said (profiles stored before this field existed read as undefined). */
+  gender: Gender | '';
   location: string;
   bio: string;
   interests: string[];
@@ -41,6 +46,7 @@ export interface SampleProfile {
   id: string;
   name: string;
   age: number;
+  gender: Gender;
   location: string;
   distanceMi: number;
   bio: string;

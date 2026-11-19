@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { useAttune } from '../lib/api/AttuneApiProvider';
 import { computeCompatibility } from '../lib/compatibility';
 import { SAMPLE_PROFILES } from '../data/profiles';
-import type { SampleProfile } from '../lib/types';
+import type { Gender, MatchingPrefs, SampleProfile } from '../lib/types';
 import { Avatar } from '../components/Avatar';
 import { EmptyState } from '../components/EmptyState';
 import { ProfileDetailDialog } from '../components/ProfileDetailDialog';
@@ -12,7 +12,14 @@ import { ProfileReportDialog } from '../components/ProfileReportDialog';
 import { useFocusTrap } from '../hooks/useFocusTrap';
 import './Discover.css';
 
-const DEFAULT_PREFS = { ageMin: 18, ageMax: 99, maxDistanceMi: 100 };
+const DEFAULT_PREFS: MatchingPrefs = { ageMin: 18, ageMax: 99, maxDistanceMi: 100, openTo: [] };
+
+/** Maps each "I'm open to" option label to the profile gender it admits. */
+const OPEN_TO_GENDER: Record<string, Gender> = {
+  Women: 'Woman',
+  Men: 'Man',
+  'Nonbinary people': 'Nonbinary',
+};
 
 /** Match celebration alertdialog. Owns the focus trap; closes on Escape. */
 function MatchDialog({
@@ -87,6 +94,11 @@ export function Discover() {
           p.age >= prefs.ageMin &&
           p.age <= prefs.ageMax &&
           p.distanceMi <= prefs.maxDistanceMi &&
+          // "I'm open to": no selection (or "Everyone") means no gender
+          // filtering; otherwise a candidate must match a selected gender.
+          (prefs.openTo.length === 0 ||
+            prefs.openTo.includes('Everyone') ||
+            prefs.openTo.some((option) => OPEN_TO_GENDER[option] === p.gender)) &&
           !state.likes.includes(p.id) &&
           !state.passes.includes(p.id) &&
           !state.hiddenIds.includes(p.id) &&
@@ -96,6 +108,7 @@ export function Discover() {
       prefs.ageMin,
       prefs.ageMax,
       prefs.maxDistanceMi,
+      prefs.openTo,
       state.likes,
       state.passes,
       state.hiddenIds,

@@ -236,6 +236,7 @@ export default function ProfileCreation() {
     const profileToSave: UserProfile = {
       name: form.name.trim(),
       age: Number.isNaN(parsedAge) ? 18 : parsedAge,
+      gender: existingProfile?.gender ?? '',
       location: existingProfile?.location ?? '',
       bio: form.bio.trim(),
       interests: existingProfile?.interests ?? [],
