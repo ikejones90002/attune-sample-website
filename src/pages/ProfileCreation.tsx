@@ -380,7 +380,10 @@ export default function ProfileCreation() {
         {step === 3 && (
           <div className="step-content slide-in">
             <h1 ref={stepHeadingRef} tabIndex={-1}>Record a Video Introduction</h1>
-            <p className="step-description">Show us your personality!</p>
+            <p className="step-description">
+              Show us your personality! A video intro is optional — skip this step if you
+              don&apos;t have a camera or would rather not record one.
+            </p>
 
             {mediaError && (
               <p className="form-error" role="alert">
@@ -411,7 +414,11 @@ export default function ProfileCreation() {
 
             <div className="button-group">
               <button type="button" onClick={() => setStep(step - 1)}>Back</button>
-              <button type="button" onClick={() => setStep(step + 1)} disabled={!videoPrev && !form.videoIntro}>Next</button>
+              {form.videoIntro || videoPrev ? (
+                <button type="button" onClick={() => setStep(step + 1)}>Next</button>
+              ) : (
+                <button type="button" onClick={() => setStep(step + 1)}>Skip for now</button>
+              )}
             </div>
           </div>
         )}
