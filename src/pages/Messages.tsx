@@ -79,6 +79,7 @@ function ThreadList() {
 
 function ThreadView({ threadId }: { threadId: string }) {
   const [state, api] = useAttune();
+  const navigate = useNavigate();
   const profile = SAMPLE_PROFILES.find((p) => p.id === threadId);
   const [draft, setDraft] = useState('');
   const [callOpen, setCallOpen] = useState(false);
@@ -189,6 +190,28 @@ function ThreadView({ threadId }: { threadId: string }) {
         <p>
           <Link to="/messages" className="back-link">
             ← All conversations
+          </Link>
+        </p>
+      </div>
+    );
+  }
+
+  // Chatting is match-first: a thread only opens for someone the user has
+  // matched with. A direct URL to anyone else's thread lands here instead
+  // of opening a conversation.
+  const isMatched = state.matches.some((match) => match.profileId === threadId);
+  if (!isMatched) {
+    return (
+      <div className="messages-page">
+        <EmptyState
+          title={`You haven't matched with ${profile.name} yet`}
+          body="You can only message people you've matched with. When you and someone like each other, they'll appear in your matches and you can start chatting."
+          actionLabel="See your matches"
+          onAction={() => navigate('/matches')}
+        />
+        <p>
+          <Link to="/swipe" className="back-link">
+            ← Discover profiles
           </Link>
         </p>
       </div>
