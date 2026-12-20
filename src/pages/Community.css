@@ -22,7 +22,8 @@
   outline-offset: var(--focus-offset);
 }
 
-.chip[aria-pressed='true'] {
+.chip[aria-pressed='true'],
+.chip[aria-pressed='true']:hover:not(:disabled) {
   background-color: var(--color-accent-strong);
   border-color: var(--color-accent-strong);
   color: var(--color-on-accent);
@@ -53,6 +54,9 @@
 }
 
 .thread-open:hover {
+  background: none;
+  box-shadow: none;
+  transform: none;
   color: var(--color-accent-text);
 }
 
@@ -202,7 +206,9 @@
 }
 
 .event-rsvp-btn[aria-pressed='true'],
-.resource-save-btn[aria-pressed='true'] {
+.resource-save-btn[aria-pressed='true'],
+.event-rsvp-btn[aria-pressed='true']:hover:not(:disabled),
+.resource-save-btn[aria-pressed='true']:hover:not(:disabled) {
   background-color: var(--color-accent-strong);
   border-color: var(--color-accent-strong);
   color: var(--color-on-accent);

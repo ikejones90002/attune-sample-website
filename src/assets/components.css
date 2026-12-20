@@ -83,6 +83,10 @@ a.btn-large {
 }
 
 .btn-text:hover:not(:disabled) {
+  /* Beat the global button:hover fill — a text button must stay text. */
+  background: transparent;
+  box-shadow: none;
+  transform: none;
   text-decoration: underline;
 }
 

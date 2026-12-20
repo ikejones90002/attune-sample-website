@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import './Features.css';
 import profileImage from '/image.png';
 
@@ -86,9 +87,8 @@ function Features() {
             <div className="feature-badge mvp">MVP Feature</div>
             <h3>Live Captioned Video Chat</h3>
             <p>
-              Crystal-clear video calls with real-time captions powered by Deepgram and AssemblyAI. 
-              Sign language users get the high frame-rate video they need, while captions ensure 
-              accessibility for everyone.
+              Video calls designed for sign language first — high frame-rate video, with real-time
+              captions planned for the MVP.
             </p>
             
             <div className="feature-highlights">
@@ -96,14 +96,14 @@ function Features() {
                 <span className="highlight-icon" aria-hidden="true">🎯</span>
                 <div>
                   <strong>Real-time accuracy</strong>
-                  <p>Speech-to-text with &lt;1 second latency</p>
+                  <p>Speech-to-text target: under a second</p>
                 </div>
               </div>
               <div className="highlight-item">
                 <span className="highlight-icon" aria-hidden="true">📹</span>
                 <div>
                   <strong>High frame-rate video</strong>
-                  <p>60fps for clear sign language visibility</p>
+                  <p>Target: 60fps for clear sign language visibility</p>
                 </div>
               </div>
               <div className="highlight-item">
@@ -332,8 +332,8 @@ function Features() {
         <div className="feature-badge mvp">MVP Feature</div>
         <h3>Safety-First Architecture</h3>
         <p className="feature-intro">
-          Your safety is paramount. Robust ID verification, comprehensive reporting tools, and 
-          effective blocking features protect our community from day one.
+          Your safety is paramount. Reporting tools and blocking are in the prototype today;
+          robust ID verification is designed to protect our community from day one of the MVP.
         </p>
 
         <div className="safety-grid">
@@ -341,8 +341,9 @@ function Features() {
             <div className="safety-icon" aria-hidden="true">🆔</div>
             <h4>ID Verification</h4>
             <p>
-              Identity verification via Persona or Veriff ensures real people with verified 
-              profiles. Critical given elevated harassment risk in this demographic.
+              Identity verification via an established verification provider is planned for the
+              MVP, so profiles are real people. Critical given elevated harassment risk in this
+              demographic.
             </p>
           </div>
 
@@ -368,8 +369,8 @@ function Features() {
             <div className="safety-icon" aria-hidden="true">👥</div>
             <h4>Dedicated Moderation</h4>
             <p>
-              Human moderators trained in disability awareness review reports and enforce 
-              community guidelines with understanding and empathy.
+              Moderation staffed by people trained in disability awareness is an MVP
+              requirement — reports reviewed by humans who understand this community.
             </p>
           </div>
         </div>
@@ -410,8 +411,8 @@ function Features() {
             <div className="timeline-content">
               <h4>Video Relay Interpreting (VRI)</h4>
               <p>
-                On-demand human interpreters available for video calls through partnership with 
-                professional interpreting services.
+                On-demand human interpreters for video calls, planned through a partnership with
+                an existing interpreting service.
               </p>
             </div>
           </div>
@@ -446,7 +447,7 @@ function Features() {
         <p>
           Join our waitlist and be among the first to try Attune when we launch.
         </p>
-        <button className="cta-primary">Join the Waitlist</button>
+        <Link to="/waitlist" className="cta-primary">Join the Waitlist</Link>
       </section>
     </div>
   );

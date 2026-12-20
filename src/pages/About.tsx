@@ -52,8 +52,8 @@ function About() {
             <div className="differentiator">
               <h4>Captioned Video First</h4>
               <p>
-                Real-time captions on video profiles and calls using Deepgram and AssemblyAI. 
-                Not an optional add-on—it's core infrastructure.
+                Captioned video is core infrastructure in the design, with
+                real-time captioning planned for the MVP — not an optional add-on.
               </p>
             </div>
             <div className="differentiator">
@@ -67,8 +67,9 @@ function About() {
             <div className="differentiator">
               <h4>Safety First</h4>
               <p>
-                ID verification, robust reporting, and dedicated moderation from day one. 
-                Our community faces elevated harassment risks—we take that seriously.
+                Reporting and blocking are in the prototype today; ID verification and dedicated
+                moderation are MVP requirements, not later bolt-ons — our community faces elevated
+                harassment risks, and we take that seriously.
               </p>
             </div>
           </div>
@@ -157,7 +158,7 @@ function About() {
             We're in active development and would love to hear from potential users, advisors, 
             and partners. Reach out to help shape the future of accessible dating.
           </p>
-          <button className="cta-primary">Get in Touch</button>
+          <a className="cta-primary" href="mailto:103softwaresolutionsllc@gmail.com">Get in Touch</a>
         </div>
       </section>
     </div>

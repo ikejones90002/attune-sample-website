@@ -59,7 +59,7 @@ function Home() {
           </div>
           <div className="value-item">
             <h3>Captioned video profiles</h3>
-            <p>Real-time captions powered by Deepgram and AssemblyAI</p>
+            <p>Captioned video is core to the design — live captions are on the MVP roadmap, not an afterthought</p>
           </div>
           <div className="value-item">
             <h3>Sign language support</h3>
@@ -67,7 +67,7 @@ function Home() {
           </div>
           <div className="value-item">
             <h3>Safety-first approach</h3>
-            <p>ID verification, robust reporting, and moderation built-in</p>
+            <p>Safety designed in from the start — reporting and blocking in the prototype; ID verification and moderation on the MVP roadmap</p>
           </div>
         </div>
       </section>

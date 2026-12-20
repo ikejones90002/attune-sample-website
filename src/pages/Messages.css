@@ -227,6 +227,9 @@
 }
 
 .msg-speak:hover {
+  background: transparent;
+  box-shadow: none;
+  transform: none;
   border-color: var(--color-accent-text);
 }
 

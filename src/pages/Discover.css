@@ -197,6 +197,9 @@
 }
 
 .btn-text:hover {
+  background: none;
+  box-shadow: none;
+  transform: none;
   color: var(--color-accent-hover);
 }
 
@@ -270,6 +273,8 @@
 .deck-menu-button:hover {
   border-color: var(--color-accent-text);
   background: var(--color-bg-raised);
+  box-shadow: none;
+  transform: none;
 }
 
 .deck-menu-button:focus-visible {
@@ -309,6 +314,8 @@
 
 .deck-menu-item:hover {
   background-color: var(--color-bg-card);
+  box-shadow: none;
+  transform: none;
 }
 
 .deck-menu-item:focus-visible {
