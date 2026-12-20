@@ -212,8 +212,13 @@
     grid-template-columns: 1fr;
   }
 
-  .roadmap-list li,
-  .decision-list li {
+  .roadmap-list li {
     padding-left: 2rem;
+  }
+
+  /* The decision badge is a 2rem circle at left: 0 — at 2rem of padding
+     it sat on top of the first characters. Keep a full 1rem gap. */
+  .decision-list li {
+    padding-left: 3rem;
   }
 }
