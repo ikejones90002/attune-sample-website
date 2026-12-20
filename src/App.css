@@ -16,15 +16,25 @@
   backdrop-filter: blur(10px);
 }
 
-/* Mobile Menu Toggle */
-.mobile-menu-toggle {
+/* Mobile Menu Toggle.
+   Selector is button.mobile-menu-toggle on purpose: the global button
+   rule in index.css (and especially button:hover, which out-specifies a
+   lone class) otherwise leaks in — purple fill, accent shadow, and a
+   hover transform that replaced the centering translateY(-50%), leaving
+   a purple pill hanging below the header after a tap. */
+button.mobile-menu-toggle {
   display: none;
   flex-direction: column;
-  justify-content: space-around;
-  width: 30px;
-  height: 25px;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 2.75rem;
+  height: 2.75rem;
+  min-height: 2.75rem;
   background: transparent;
+  background-color: transparent;
   border: none;
+  box-shadow: none;
   cursor: pointer;
   padding: 0;
   z-index: 101;
@@ -34,8 +44,16 @@
   transform: translateY(-50%);
 }
 
+button.mobile-menu-toggle:hover,
+button.mobile-menu-toggle:active {
+  background-color: transparent;
+  box-shadow: none;
+  transform: translateY(-50%);
+}
+
 .hamburger-line {
-  width: 100%;
+  flex: 0 0 auto;
+  width: 22px;
   height: 3px;
   background: var(--text-primary);
   border-radius: 3px;
@@ -673,7 +691,7 @@ footer {
     position: relative;
   }
 
-  .mobile-menu-toggle {
+  button.mobile-menu-toggle {
     display: flex;
   }
 
