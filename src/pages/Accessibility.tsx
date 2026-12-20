@@ -29,7 +29,7 @@ function Accessibility() {
             Provide descriptive alternative text for all images, icons, and multimedia elements to assist users relying on screen readers.
           </li>
           <li>
-            Color choices and contrasts meet WCAG AAA standards to ensure readability for low-vision users.
+            Color choices and contrasts are held to WCAG 2.2 AA standards, with AAA-level contrast (7:1) targeted for core text, to ensure readability for low-vision users.
           </li>
         </ul>
       </section>

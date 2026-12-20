@@ -60,7 +60,8 @@ function About() {
               <h4>Sign Language Inclusive</h4>
               <p>
                 ASL, BSL, and other sign languages are welcome and supported. High frame-rate 
-                video, VRI partnerships, and eventually sign recognition research.
+                video is core; interpreter-service integration and sign recognition research 
+                are on the roadmap.
               </p>
             </div>
             <div className="differentiator">
@@ -82,9 +83,10 @@ function About() {
               of our design system.
             </li>
             <li>
-              <strong>Community-driven development.</strong> We're working with Deaf and blind 
-              advisors to validate features, test usability, and ensure cultural sensitivity 
-              (especially around sign language).
+              <strong>Community-driven development.</strong> Every feature is tested with 
+              assistive technology before it ships, and the acceptance bar is set by the lived 
+              requirements of Deaf and blind users — especially around sign language and 
+              cultural sensitivity.
             </li>
             <li>
               <strong>Don't build what already exists.</strong> Partner with existing services 
@@ -119,8 +121,33 @@ function About() {
             </li>
           </ul>
           <p>
-            Attune fills this gap. We're the first dating app built <em>for</em> these communities, 
-            not adapted to them.
+            Attune fills this gap. It is built <em>for</em> these communities from the first 
+            line of code — not adapted to them afterward.
+          </p>
+        </div>
+
+        <div className="about-section">
+          <h3>Where Attune Started</h3>
+          <p>
+            Attune originated with Andrew Soimis, who first conceived the idea at Persevere. 
+            It is now being designed and built by Isaac Jones and 103 Software Solutions LLC, 
+            carrying the original idea forward as a working, accessibility-first prototype.
+          </p>
+        </div>
+
+        <div className="about-section">
+          <h3>Project Status</h3>
+          <p>
+            Attune is a working prototype, and this site is its public demo: every screen is 
+            functional, and all profiles and sample data are fictional. You can run the 
+            interactive prototype itself — the same build reviewers are invited to explore — 
+            from the Prototype link in the navigation.
+          </p>
+          <p>
+            The prototype has been through a full accessibility audit, with every finding 
+            resolved, and the work continues: most recently, a WCAG contrast pass across the 
+            site's calls to action and form fields. In December 2026, a Letter of Inquiry for 
+            Attune was submitted to the Mozilla Fellowship program.
           </p>
         </div>
 

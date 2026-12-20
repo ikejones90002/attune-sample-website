@@ -207,13 +207,13 @@ function Features() {
             <div className="feature-badge mvp">MVP Feature</div>
             <h3>High-Contrast Theming & Adjustable Text</h3>
             <p>
-              Beautiful design that doesn't sacrifice accessibility. High-contrast mode meets 
-              WCAG AAA standards by default, with adjustable text sizing and spacing for 
-              low-vision users.
+              Beautiful design that doesn't sacrifice accessibility. High-contrast mode is 
+              built to WCAG 2.2 AA by default and targets AAA-level contrast (7:1) for core 
+              text, with adjustable text sizing and spacing for low-vision users.
             </p>
             
             <ul className="feature-list">
-              <li>WCAG AAA contrast ratios (7:1 minimum)</li>
+              <li>AAA-level contrast targeted for core text (7:1)</li>
               <li>Font sizes adjustable from 100% to 200%</li>
               <li>Increased spacing between interactive elements</li>
               <li>No reliance on color alone for information</li>
@@ -223,7 +223,7 @@ function Features() {
 
             <div className="stat-callout">
               <p className="stat-number">7:1</p>
-              <p className="stat-label">Minimum contrast ratio (WCAG AAA)</p>
+              <p className="stat-label">Target contrast ratio for core text</p>
             </div>
           </div>
         </div>

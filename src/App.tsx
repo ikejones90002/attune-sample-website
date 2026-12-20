@@ -110,6 +110,7 @@ function App() {
           <div className="footer-content">
             <nav className="footer-links" aria-label="Footer">
               <Link to="/waitlist">Join the Waitlist</Link>
+              <a href={`${import.meta.env.BASE_URL}prototype.html`}>Interactive Prototype</a>
               <Link to="/features">Features</Link>
               <Link to="/about">About</Link>
               <Link to="/roadmap">Roadmap</Link>
