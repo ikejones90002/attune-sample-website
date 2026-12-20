@@ -198,37 +198,40 @@ main {
   min-height: calc(100vh - 200px);
 }
 
-/* Page-specific styling for visual distinction */
+/* Page-specific styling for visual distinction.
+   Backgrounds must use the theme variables: the previous hardcoded dark
+   gradients stayed dark in light mode while text colors flipped,
+   leaving dark text on a dark background (headings unreadable). */
 main.home {
   background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
 }
 
 main.features {
-  background: linear-gradient(180deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-tertiary) 100%);
 }
 
 main.about {
-  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
 }
 
 main.roadmap {
-  background: linear-gradient(180deg, #141e30 0%, #243b55 100%);
+  background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%);
 }
 
 main.architecture {
-  background: linear-gradient(180deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+  background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-tertiary) 100%);
 }
 
 main.onboarding {
-  background: linear-gradient(180deg, #2c3e50 0%, #3498db 100%);
+  background: linear-gradient(180deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
 }
 
 main.profile {
-  background: linear-gradient(180deg, #434343 0%, #000000 100%);
+  background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 60%, var(--bg-tertiary) 100%);
 }
 
 main.swipe {
-  background: linear-gradient(180deg, #ff6b6b 0%, #ee5a24 100%);
+  background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%);
 }
 
 /* Footer Styles */
