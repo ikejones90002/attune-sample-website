@@ -19,6 +19,9 @@ function Home() {
           <Link to="/features" className="cta-secondary">
             Explore Features
           </Link>
+          <a href={`${import.meta.env.BASE_URL}prototype.html`} className="cta-secondary">
+            Try the Interactive Prototype
+          </a>
         </div>
       </section>
       <section className="features-preview">

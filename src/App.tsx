@@ -56,6 +56,7 @@ function Navigation() {
         <Link to="/settings" className={`nav-link ${isActive('/settings') ? 'active' : ''}`} aria-current={isActive('/settings') ? 'page' : undefined} onClick={closeMobileMenu}>Settings</Link>
         <Link to="/onboarding" className={`nav-link ${isActive('/onboarding') ? 'active' : ''}`} aria-current={isActive('/onboarding') ? 'page' : undefined} onClick={closeMobileMenu}>Onboarding</Link>
         <Link to="/profile" className={`nav-link ${isActive('/profile') ? 'active' : ''}`} aria-current={isActive('/profile') ? 'page' : undefined} onClick={closeMobileMenu}>Profile</Link>
+        <a href={`${import.meta.env.BASE_URL}prototype.html`} className="nav-link" onClick={closeMobileMenu}>Prototype</a>
       </nav>
     </>
   );
